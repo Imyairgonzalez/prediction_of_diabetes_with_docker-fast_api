@@ -1,5 +1,5 @@
 #  Diabetes Prediction 
-![Diabetes Prediction ]()
+![Diabetes Prediction ](https://github.com/Imyairgonzalez/prediction_of_diabetes_with_docker-fast_api/blob/69edb4f35e516316f2ff285b07c0588c8537be66/body_predict.png)
 
 In this repository applied EDA at the data, train a Machine Learning Model to predict diabetes with many features, later connect with an API and deploy with Docker.
 
@@ -52,7 +52,7 @@ In this repository applied EDA at the data, train a Machine Learning Model to pr
   "petal_width": 9
 }
 ```
-![Prediction ]()
+![Prediction ](https://github.com/Imyairgonzalez/prediction_of_diabetes_with_docker-fast_api/blob/69edb4f35e516316f2ff285b07c0588c8537be66/result_predict.png)
 
 
 **Salida (`Response`):**
